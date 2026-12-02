@@ -53,7 +53,7 @@ chisel-file [flags] <package>...
                                "deb" is the whole deb, which needs no slice
                                definition file, "all" is every slice
                                (default: deb)
-      --ignore=<glob>[,...]    leave matching paths out (chisel glob syntax)
+  -I, --ignore=<glob>[,...]    leave matching paths out (chisel glob syntax)
       --backend=<builtin|path> what runs file: the built-in port of libmagic
                                (default), or the file binary on PATH
       --raw                    show file's lines as they are, no normalising;
